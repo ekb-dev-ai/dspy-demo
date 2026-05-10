@@ -1,0 +1,85 @@
+{
+  "predict": {
+    "traces": [],
+    "train": [],
+    "demos": [
+      {
+        "augmented": true,
+        "review": "Absolutely love this product, exceeded all expectations!",
+        "reasoning": "The review expresses strong positive sentiment with phrases like \"Absolutely love\" and \"exceeded all expectations,\" indicating a highly satisfied customer.",
+        "sentiment": "positive",
+        "confidence": 0.95,
+        "key_phrases": [
+          "Absolutely love this product",
+          "exceeded all expectations"
+        ]
+      },
+      {
+        "augmented": true,
+        "review": "Complete waste of money. Broke after two days.",
+        "reasoning": "The review expresses extreme dissatisfaction with the product, stating it was a \"complete waste of money\" and broke quickly. These are strong indicators of negative sentiment.",
+        "sentiment": "negative",
+        "confidence": 0.98,
+        "key_phrases": [
+          "complete waste of money",
+          "broke after two days"
+        ]
+      },
+      {
+        "augmented": true,
+        "review": "It's fine. Nothing special but does the job.",
+        "reasoning": "The review expresses a neutral opinion. While acknowledging the product \"does the job,\" it explicitly states it's \"nothing special,\" indicating a lack of strong positive or negative feelings.",
+        "sentiment": "neutral",
+        "confidence": 0.75,
+        "key_phrases": [
+          "does the job",
+          "nothing special"
+        ]
+      },
+      {
+        "augmented": true,
+        "review": "Fast shipping! Product is okay but not as described.",
+        "reasoning": "The review expresses a positive aspect (fast shipping) but is ultimately let down by the product not meeting expectations or its description. This leads to a slightly negative overall sentiment.",
+        "sentiment": "negative",
+        "confidence": 0.75,
+        "key_phrases": [
+          "not as described",
+          "okay"
+        ]
+      }
+    ],
+    "signature": {
+      "instructions": "Classify the sentiment of a product review.",
+      "fields": [
+        {
+          "prefix": "Review:",
+          "description": "${review}"
+        },
+        {
+          "prefix": "Reasoning:",
+          "description": "brief explanation of the classification"
+        },
+        {
+          "prefix": "Sentiment:",
+          "description": "positive, negative, or neutral"
+        },
+        {
+          "prefix": "Confidence:",
+          "description": "confidence score between 0.0 and 1.0"
+        },
+        {
+          "prefix": "Key Phrases:",
+          "description": "list of phrases that indicate the sentiment"
+        }
+      ]
+    },
+    "lm": null
+  },
+  "metadata": {
+    "dependency_versions": {
+      "python": "3.11",
+      "dspy": "3.1.3",
+      "cloudpickle": "3.1"
+    }
+  }
+}
