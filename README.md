@@ -2,6 +2,10 @@
 
 Small standalone scripts exploring [DSPy](https://github.com/stanfordnlp/dspy): signatures, RAG with ChromaDB, optimizers, multi-step flows, and tool-calling / ReAct-style agents.
 
+## 🎥 Demo Video
+
+https://www.youtube.com/watch?v=IkhR4PSskjU
+
 ## Setup
 
 Requires Python 3.10–3.14 and [Poetry](https://python-poetry.org/).
