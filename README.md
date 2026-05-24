@@ -4,7 +4,7 @@ Small standalone scripts exploring [DSPy](https://github.com/stanfordnlp/dspy): 
 
 ## 🎥 Demo Video
 
-https://www.youtube.com/watch?v=IkhR4PSskjU
+[![Watch the video](https://img.youtube.com/vi/IkhR4PSskjU/maxresdefault.jpg)](https://www.youtube.com/watch?v=IkhR4PSskjU)
 
 ## Setup
 
